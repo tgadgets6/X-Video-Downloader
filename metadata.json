@@ -1,0 +1,6 @@
+{
+  "name": "Twitter Video Downloader",
+  "description": "A clean, responsive, and minimalist Twitter/X video downloader with layout validation, multiple resolution options, and audio extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
